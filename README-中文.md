@@ -82,9 +82,9 @@ cmake -S test -B build/test
 
 cmake --build build/test
 
-CTEST\_OUTPUT\_ON\_FAILURE=1 cmake --build build/test --target test
+CTEST_OUTPUT_ON_FAILURE=1 cmake --build build/test --target test
 
-\# 或者直接调用可执行文件：
+# 或者直接调用可执行文件：
 
 ./build/test/GreeterTests
 ```
@@ -100,11 +100,11 @@ CTEST\_OUTPUT\_ON\_FAILURE=1 cmake --build build/test --target test
 ```
 cmake -S test -B build/test
 
-\# 查看更改
+# 查看更改
 
 cmake --build build/test --target format
 
-\# 应用更改
+# 应用更改
 
 cmake --build build/test --target fix-format
 ```
@@ -128,7 +128,7 @@ cmake -S documentation -B build/doc
 
 cmake --build build/doc --target GenerateDocs
 
-\# 查看文档
+# 查看文档
 
 open build/doc/doxygen/html/index.html
 ```
@@ -146,19 +146,19 @@ cmake -S all -B build
 
 cmake --build build
 
-\# 运行测试
+# 运行测试
 
 ./build/test/GreeterTests
 
-\# 格式化代码
+# 格式化代码
 
 cmake --build build --target fix-format
 
-\# 运行独立程序
+# 运行独立程序
 
 ./build/standalone/Greeter --help
 
-\# 构建文档
+# 构建文档
 
 cmake --build build --target GenerateDocs
 ```
